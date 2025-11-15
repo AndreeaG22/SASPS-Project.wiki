@@ -16,7 +16,7 @@ Users need the ability to add new documents to the system. This is the foundatio
 
 - User can provide a title (required, max 200 characters)
 - User can provide a description (optional, max 2000 characters)
-- User can upload a file (required, max 10MB initially)
+- User can upload a file (required, max 20MB initially)
 - System captures creation timestamp automatically
 - System captures creator identity automatically
 - System assigns a unique identifier (GUID) to each document
